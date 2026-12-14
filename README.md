@@ -2,36 +2,29 @@
 
 ![Twilight](https://raw.githubusercontent.com/twlite/twlite/refs/heads/main/public/banner.webp)
 
-I'm a self-taught software engineer from Nepal. I've been writing code since 2018, mostly because I enjoy figuring out how things work.
+I'm a self-taught software engineer from Nepal. I've been coding since 2018 and mostly work with TypeScript and Rust.
 
-I spend a lot of my time building developer tools, messing with runtimes, and contributing to open source. TypeScript and Rust are my usual picks.
+I like building developer tools and learning how things work underneath. Right now I'm working on [Tuki](https://github.com/tukijs/tuki), a JavaScript and TypeScript runtime that uses Ladybird's LibJS engine.
 
-I'm also a co-founder of [Neplex](https://neplextech.com), where we're building software products and open-source tools.
+I'm also a co-founder of [Neplex](https://neplextech.com).
 
-### Things I've built
+### Projects
 
-A few projects I've worked on over the years:
-
+- [**Tuki**](https://github.com/tukijs/tuki): An experimental, embeddable JavaScript and TypeScript runtime written in Rust.
+- [**Remedia**](https://remedia.twlite.dev): An audio engine built with Rust and FFmpeg.
 - [**Webview**](https://github.com/webviewjs/webview): Native webviews for Node.js, Bun, and Deno.
 - [**Yasumu**](https://yasumu.dev): An open-source API development and testing tool.
 - [**CommandKit**](https://commandkit.dev): A framework for building Discord bots.
-- [**use-macro**](https://github.com/neplextech/use-macro): Compile-time function execution for JavaScript and TypeScript.
 - [**OpenPrinter**](https://oppa.neplex.dev): Connecting cloud applications to local printers.
-- [**EcmaCraft**](https://github.com/twlite/ecmacraft): Writing Minecraft plugins in TypeScript, because apparently Java wasn't enough.
+- [**use-macro**](https://github.com/neplextech/use-macro): Compile-time function execution for JavaScript and TypeScript.
+- [**EcmaCraft**](https://github.com/twlite/ecmacraft): Write Minecraft plugins in TypeScript.
 
-There's more on my [projects page](https://twlite.dev/projects), including some experiments that probably shouldn't have made it past midnight.
+More on my [projects page](https://twlite.dev/projects).
 
 ### Support my work
 
-Most of my projects are open source. If you've found something useful and feel like supporting what I do, you can:
+If you've found any of my open-source projects useful, you can support my work on [Patreon](https://patreon.com/twlite) or [buy me a momo](https://buymemomo.com/twilight).
 
-- [Buy me a momo](https://buymemomo.com/twilight)
-- [Support me on Patreon](https://patreon.com/twlite)
+### Find me elsewhere
 
-No pressure, using my projects is already appreciated.
-
-### Elsewhere
-
-[Website](https://twlite.dev) · [Blog](https://twlite.dev/blogs) · [Projects](https://twlite.dev/projects) · [Twitter](https://twitter.com/hellotwlite) · [Email](mailto:hello@twlite.dev)
-
-<sub>Probably procrastinating on something right now.</sub>
+[Website](https://twlite.dev) · [Blog](https://twlite.dev/blogs) · [Photography](https://twlite.dev/gallery) · [Twitter](https://twitter.com/hellotwlite) · [Email](mailto:hello@twlite.dev)
