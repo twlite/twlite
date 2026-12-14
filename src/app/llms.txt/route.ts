@@ -18,7 +18,7 @@ export async function GET() {
     "",
     "## Pages",
     "",
-    "- [Home](/) — Landing page with work, side quest, and featured song",
+    "- [Home](/) — About me, my work, and interests outside software",
     "- [Blogs](/blogs) — Writing on TypeScript, runtimes, developer tooling, and maintainable systems",
     "- [Projects](/projects) — Open source projects and tools",
     "- [Gallery](/gallery) — Photographs",

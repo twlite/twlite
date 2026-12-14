@@ -2,6 +2,13 @@ import type { ContentCardProps } from "@/components/content-card";
 
 export const projects: ContentCardProps[] = [
   {
+    title: "Tuki",
+    url: "https://github.com/tukijs/tuki",
+    image: "https://github.com/tukijs.png",
+    description:
+      "An experimental, embeddable JavaScript and TypeScript runtime written in Rust and powered by Ladybird's LibJS engine.",
+  },
+  {
     title: "Yasumu",
     url: "https://yasumu.dev",
     image: "https://github.com/yasumu-org.png",

@@ -7,7 +7,7 @@ import { createPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = createPageMetadata({
   title: "Projects",
   description:
-    "My projects across API tooling, Discord.js infrastructure, webviews, compilers, and developer utilities.",
+    "Open-source projects I've worked on, including JavaScript runtimes, API tools, libraries, and developer utilities.",
   path: "/projects",
 });
 
